@@ -1,0 +1,226 @@
+/* Treasures of Zanzibar House: "The Carved Door". Indigo night, aged brass, lime-wash ivory. Cormorant Garamond + Manrope. */
+body.demo-treasures-zanzibar {
+	--bg: #F4EEE2;
+	--bg-2: #EBE3D3;
+	--ink: #1A1D36;
+	--muted: #51536A;
+	--deep: #161A33;
+	--deep-2: #1F2444;
+	--brass: #B08A52;
+	--brass-soft: #D9BE8E;
+	--accent: #1A1D36;
+	--accent-strong: #2C3160;
+	--on-accent: #F4EEE2;
+	--line: rgba(26, 29, 54, .14);
+	--line-strong: rgba(26, 29, 54, .34);
+	--focus: #8A6A35;
+	--font-display: 'Cormorant Garamond', Georgia, serif;
+	--font-body: 'Manrope', system-ui, sans-serif;
+	--radius-btn: 2px;
+	--radius-field: 2px;
+	--nav-bg: #F4EEE2;
+	--arch: 999px 999px 0 0;
+}
+
+.demo-treasures-zanzibar .elementor-widget-text-editor { color: var(--muted); }
+
+/* Type */
+.demo-treasures-zanzibar h1.elementor-heading-title { font: 600 clamp(46px, 6.6vw, 88px)/1 var(--font-display); letter-spacing: -0.015em; }
+.demo-treasures-zanzibar h2.elementor-heading-title { font: 600 clamp(34px, 4.4vw, 58px)/1.04 var(--font-display); letter-spacing: -0.01em; }
+.demo-treasures-zanzibar h3.elementor-heading-title { font: 600 30px/1.1 var(--font-display); }
+.demo-treasures-zanzibar .eyebrow p { margin: 0; display: inline-flex; align-items: center; gap: 12px; font: 600 12px/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: #8A6A35; }
+.demo-treasures-zanzibar .eyebrow p::before { content: ''; width: 28px; height: 1px; background: currentColor; }
+
+/* Buttons: squared, with a brass hairline inside */
+.demo-treasures-zanzibar .elementor-button { letter-spacing: .04em; padding: 0 28px; box-shadow: inset 0 0 0 1px rgba(217, 190, 142, .35); }
+.demo-treasures-zanzibar .is-line .elementor-button { box-shadow: none; }
+.demo-treasures-zanzibar .is-text .elementor-button { background: transparent; color: var(--ink); padding: 0; min-height: 44px; box-shadow: none; border-bottom: 1px solid var(--brass); border-radius: 0; }
+.demo-treasures-zanzibar .is-text .elementor-button:hover { background: transparent; color: #8A6A35; }
+
+/* Header */
+.demo-treasures-zanzibar .site-head { background: rgba(244, 238, 226, .93); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.demo-treasures-zanzibar .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+.demo-treasures-zanzibar .brand__mark { width: 22px; height: 30px; border: 1.5px solid var(--brass); border-radius: 999px 999px 0 0; position: relative; flex: none; }
+.demo-treasures-zanzibar .brand__mark::after { content: ''; position: absolute; left: 50%; top: 6px; bottom: 0; width: 1px; background: var(--brass); }
+.demo-treasures-zanzibar .brand__text { display: grid; line-height: 1; gap: 4px; }
+.demo-treasures-zanzibar .brand__name { font: 700 26px/1 var(--font-display); letter-spacing: .01em; margin: 0; }
+.demo-treasures-zanzibar .brand__place { font: 600 10px/1 var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: #8A6A35; }
+.demo-treasures-zanzibar .site-nav { margin-left: auto; }
+
+/* Hero: the door */
+.demo-treasures-zanzibar .tz-hero { padding: clamp(40px, 6vw, 80px) 0 clamp(56px, 7vw, 96px) !important; background:
+	radial-gradient(120% 80% at 85% 10%, rgba(176, 138, 82, .12), transparent 60%), var(--bg); }
+.demo-treasures-zanzibar .tz-hero__grid { display: grid !important; grid-template-columns: 1.05fr .95fr; gap: clamp(32px, 6vw, 88px) !important; align-items: center; }
+.demo-treasures-zanzibar .tz-hero__copy { gap: 24px !important; }
+.demo-treasures-zanzibar .tz-hero__lead { font-size: 19px; max-width: 520px; }
+.demo-treasures-zanzibar .tz-hero__copy > * { animation: tz-up .9s cubic-bezier(.2,.7,.2,1) both; }
+.demo-treasures-zanzibar .tz-hero__copy > *:nth-child(2) { animation-delay: .1s; }
+.demo-treasures-zanzibar .tz-hero__copy > *:nth-child(3) { animation-delay: .2s; }
+.demo-treasures-zanzibar .tz-hero__copy > *:nth-child(4) { animation-delay: .3s; }
+
+.demo-treasures-zanzibar .tz-door { position: relative; aspect-ratio: 3 / 4; max-height: 78vh; width: 100%; max-width: 520px; justify-self: center; border-radius: var(--arch); overflow: hidden; perspective: 1400px; isolation: isolate; box-shadow: 0 40px 80px -40px rgba(22, 26, 51, .55); }
+.demo-treasures-zanzibar .tz-door::after { content: ''; position: absolute; inset: 12px; border: 1.5px solid rgba(217, 190, 142, .85); border-radius: var(--arch); z-index: 3; pointer-events: none; }
+.demo-treasures-zanzibar .tz-door > .elementor-element { position: absolute !important; inset: 0; width: 100% !important; }
+.demo-treasures-zanzibar .tz-door__img, .demo-treasures-zanzibar .tz-door__img .elementor-widget-container { position: absolute !important; inset: 0; height: 100%; }
+.demo-treasures-zanzibar .tz-door__img img { width: 100%; height: 100%; object-fit: cover; animation: tz-settle 2.6s .5s cubic-bezier(.2,.7,.2,1) both; }
+.demo-treasures-zanzibar .tz-door__leaf { position: absolute; top: 0; bottom: 0; width: 50%; z-index: 2; backface-visibility: hidden;
+	background:
+		repeating-linear-gradient(90deg, transparent 0 22px, rgba(0, 0, 0, .18) 22px 24px),
+		radial-gradient(circle at 50% 18%, rgba(217, 190, 142, .5) 0 3px, transparent 4px) 0 0 / 100% 64px,
+		linear-gradient(180deg, #4A2F1D, #2E1C12);
+	box-shadow: inset 0 0 0 10px rgba(46, 28, 18, .9), inset 0 0 0 12px rgba(176, 138, 82, .6); }
+.demo-treasures-zanzibar .tz-door__leaf--l { left: 0; transform-origin: left center; animation: tz-open-l 1.8s .6s cubic-bezier(.65,0,.35,1) forwards; }
+.demo-treasures-zanzibar .tz-door__leaf--r { right: 0; transform-origin: right center; animation: tz-open-r 1.8s .6s cubic-bezier(.65,0,.35,1) forwards; }
+@keyframes tz-open-l { to { transform: rotateY(-100deg); opacity: 0; visibility: hidden; } }
+@keyframes tz-open-r { to { transform: rotateY(100deg); opacity: 0; visibility: hidden; } }
+@keyframes tz-settle { from { transform: scale(1.12); filter: brightness(.6); } to { transform: none; filter: none; } }
+@keyframes tz-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+	.demo-treasures-zanzibar .tz-door__leaf { display: none; }
+	.demo-treasures-zanzibar .tz-door__img img, .demo-treasures-zanzibar .tz-hero__copy > * { animation: none; }
+}
+
+/* Proof strip */
+.demo-treasures-zanzibar .tz-proof { background: var(--deep); color: var(--bg); }
+.demo-treasures-zanzibar .tz-proof__list { list-style: none; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); }
+.demo-treasures-zanzibar .tz-proof__list li { padding: 30px 24px; border-left: 1px solid rgba(217, 190, 142, .25); display: grid; gap: 6px; }
+.demo-treasures-zanzibar .tz-proof__list li:first-child { border-left: 0; }
+.demo-treasures-zanzibar .tz-proof__list strong { font: 600 38px/1 var(--font-display); color: var(--brass-soft); }
+.demo-treasures-zanzibar .tz-proof__list span { font-size: 14px; letter-spacing: .04em; color: rgba(244, 238, 226, .82); }
+
+/* Inside */
+.demo-treasures-zanzibar .tz-inside, .demo-treasures-zanzibar .tz-town, .demo-treasures-zanzibar .tz-rooms, .demo-treasures-zanzibar .tz-voices { padding: clamp(72px, 9vw, 128px) 0 !important; }
+.demo-treasures-zanzibar .tz-inside__grid, .demo-treasures-zanzibar .tz-town__grid { display: grid !important; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 96px) !important; align-items: center; }
+.demo-treasures-zanzibar .tz-inside__copy, .demo-treasures-zanzibar .tz-town__copy { gap: 22px !important; }
+.demo-treasures-zanzibar .tz-inside__media, .demo-treasures-zanzibar .tz-town__media { position: relative; min-height: 560px; }
+.demo-treasures-zanzibar .tz-inside__a { width: 78%; }
+.demo-treasures-zanzibar .tz-inside__a img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; border-radius: var(--arch); }
+.demo-treasures-zanzibar .tz-inside__b { position: absolute !important; right: 0; bottom: -24px; width: 44%; }
+.demo-treasures-zanzibar .tz-inside__b img { aspect-ratio: 3 / 4; object-fit: cover; width: 100%; border: 8px solid var(--bg); }
+
+/* Rooftop */
+.demo-treasures-zanzibar .tz-rooftop { position: relative; background: var(--deep); padding-bottom: clamp(56px, 7vw, 96px) !important; }
+.demo-treasures-zanzibar .tz-rooftop__img img { width: 100%; aspect-ratio: 21 / 9; max-height: 680px; object-fit: cover; }
+.demo-treasures-zanzibar .tz-rooftop__card { position: relative; z-index: 1; gap: 18px !important; width: min(700px, calc(100% - 32px)) !important; max-width: 700px !important;
+	margin: -180px 0 0 max(16px, calc((100% - 1240px) / 2 + 24px)) !important; padding: 48px 44px 44px !important;
+	background: var(--deep-2); border-top: 2px solid var(--brass); box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .6); }
+.demo-treasures-zanzibar .tz-rooftop .elementor-heading-title { color: var(--bg); }
+.demo-treasures-zanzibar .tz-rooftop .elementor-widget-text-editor { color: rgba(244, 238, 226, .82); }
+.demo-treasures-zanzibar .tz-rooftop .eyebrow p { color: var(--brass-soft); }
+.demo-treasures-zanzibar .tz-rooftop__thumbs { display: grid !important; grid-template-columns: 1fr 1fr; gap: 12px !important; margin-top: 8px; }
+.demo-treasures-zanzibar .tz-rooftop__thumbs img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+
+/* Rooms */
+.demo-treasures-zanzibar .tz-headrow { gap: 14px !important; margin-bottom: 48px; max-width: 760px; }
+.demo-treasures-zanzibar .tz-rooms__grid { display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 28px !important; }
+.demo-treasures-zanzibar .tz-room { gap: 18px !important; }
+.demo-treasures-zanzibar .tz-room__img img { aspect-ratio: 3 / 4; object-fit: cover; width: 100%; border-radius: var(--arch); transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.demo-treasures-zanzibar .tz-room:hover .tz-room__img img { transform: translateY(-6px); }
+.demo-treasures-zanzibar .tz-room__body { gap: 10px !important; }
+
+/* Town */
+.demo-treasures-zanzibar .tz-town { background: var(--bg-2); }
+.demo-treasures-zanzibar .tz-town__a img { aspect-ratio: 4 / 5; object-fit: cover; width: 82%; margin-left: auto; }
+.demo-treasures-zanzibar .tz-town__b { position: absolute !important; left: 0; bottom: -24px; width: 42%; }
+.demo-treasures-zanzibar .tz-town__b img { aspect-ratio: 1; object-fit: cover; width: 100%; border-radius: 50%; border: 8px solid var(--bg-2); }
+.demo-treasures-zanzibar .tz-steps { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 0; }
+.demo-treasures-zanzibar .tz-steps li { display: grid; grid-template-columns: 56px 1fr; gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); }
+.demo-treasures-zanzibar .tz-steps li:last-child { border-bottom: 1px solid var(--line); }
+.demo-treasures-zanzibar .tz-steps span { font: italic 600 30px/1 var(--font-display); color: #8A6A35; }
+.demo-treasures-zanzibar .tz-steps strong { font: 600 22px/1.2 var(--font-display); display: block; margin-bottom: 4px; }
+.demo-treasures-zanzibar .tz-steps p { margin: 0; color: var(--muted); }
+
+/* Voices */
+.demo-treasures-zanzibar .tz-quotes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.demo-treasures-zanzibar .tz-quotes li { padding: 36px 28px 28px; border-top: 2px solid var(--brass); background: rgba(255, 255, 255, .45); }
+.demo-treasures-zanzibar .tz-quotes blockquote { margin: 0; padding: 0; border: 0; color: var(--ink); font-style: normal; }
+.demo-treasures-zanzibar .tz-quotes blockquote p { font: italic 500 clamp(24px, 2.4vw, 30px)/1.25 var(--font-display); margin: 0; color: var(--ink); }
+.demo-treasures-zanzibar .tz-quote__src { margin: 18px 0 0; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+
+/* CTA */
+.demo-treasures-zanzibar .tz-cta { background: var(--deep); color: var(--bg); padding: clamp(72px, 9vw, 120px) 0 !important; text-align: center; }
+.demo-treasures-zanzibar .tz-cta__inner { align-items: center; gap: 22px !important; max-width: 820px; }
+.demo-treasures-zanzibar .tz-cta .elementor-heading-title { color: var(--bg); }
+.demo-treasures-zanzibar .tz-cta__text { color: rgba(244, 238, 226, .82); max-width: 600px; }
+.demo-treasures-zanzibar .tz-cta .btn-row { justify-content: center; }
+.demo-treasures-zanzibar .tz-cta .elementor-button { background: var(--brass-soft); color: var(--deep); }
+.demo-treasures-zanzibar .tz-cta .elementor-button:hover { background: #E8D3AC; color: var(--deep); }
+.demo-treasures-zanzibar .tz-cta .is-line .elementor-button { background: transparent; color: var(--bg); }
+.demo-treasures-zanzibar .tz-arch-icon { display: block; width: 34px; height: 46px; border: 1.5px solid var(--brass-soft); border-radius: 999px 999px 0 0; margin: 0 auto; position: relative; }
+.demo-treasures-zanzibar .tz-arch-icon::after { content: ''; position: absolute; left: 50%; top: 10px; bottom: 0; width: 1px; background: var(--brass-soft); }
+
+/* Footer */
+.demo-treasures-zanzibar .site-foot { background: #10132A; color: rgba(244, 238, 226, .82); padding: 64px 0 32px; }
+.demo-treasures-zanzibar .site-foot__grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; }
+.demo-treasures-zanzibar .site-foot .brand__name { color: var(--bg); font-size: 28px; }
+.demo-treasures-zanzibar .site-foot__label { font: 600 12px/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--brass-soft); margin: 0 0 14px; }
+.demo-treasures-zanzibar .site-foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.demo-treasures-zanzibar .site-foot a { text-underline-offset: 4px; }
+.demo-treasures-zanzibar .site-foot__note { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(217, 190, 142, .2); }
+
+/* Rooms page */
+.demo-treasures-zanzibar .tz-pagehead { padding: clamp(56px, 8vw, 110px) 0 clamp(32px, 4vw, 56px) !important; }
+.demo-treasures-zanzibar .tz-pagehead .wrap { gap: 18px !important; max-width: 900px; margin-left: max(0px, calc((100% - 1240px) / 2)); }
+.demo-treasures-zanzibar .tz-pagehead__lead { font-size: 19px; max-width: 640px; }
+.demo-treasures-zanzibar .tz-roomrow { padding: clamp(40px, 6vw, 72px) 0 !important; border-top: 1px solid var(--line); }
+.demo-treasures-zanzibar .tz-roomrow__grid { display: grid !important; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 88px) !important; align-items: center; }
+.demo-treasures-zanzibar .tz-roomrow.is-flip .tz-roomrow__frame { order: 2; }
+.demo-treasures-zanzibar .tz-roomrow__img img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; border-radius: var(--arch); }
+.demo-treasures-zanzibar .tz-roomrow__copy { gap: 18px !important; }
+.demo-treasures-zanzibar .tz-feat { list-style: none; margin: 4px 0 8px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; }
+.demo-treasures-zanzibar .tz-feat li { padding-left: 22px; position: relative; color: var(--ink); }
+.demo-treasures-zanzibar .tz-feat li::before { content: ''; position: absolute; left: 0; top: .5em; width: 9px; height: 12px; border: 1.5px solid var(--brass); border-radius: 999px 999px 0 0; }
+.demo-treasures-zanzibar .tz-policy { background: var(--bg-2); padding: clamp(56px, 7vw, 88px) 0 !important; }
+.demo-treasures-zanzibar .tz-policy__title { font: 600 clamp(30px, 3.4vw, 44px)/1.1 var(--font-display); margin: 0 0 28px; }
+.demo-treasures-zanzibar .tz-policy__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin: 0; }
+.demo-treasures-zanzibar .tz-policy__grid dt { font: 600 12px/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: #8A6A35; margin-bottom: 10px; }
+.demo-treasures-zanzibar .tz-policy__grid dd { margin: 0; color: var(--ink); }
+
+/* Book page */
+.demo-treasures-zanzibar .tz-book { padding: clamp(48px, 7vw, 96px) 0 !important; }
+.demo-treasures-zanzibar .tz-book__grid { display: grid !important; grid-template-columns: .9fr 1.1fr; gap: clamp(32px, 6vw, 80px) !important; align-items: start; }
+.demo-treasures-zanzibar .tz-book__info { gap: 20px !important; position: sticky; top: 110px; }
+.demo-treasures-zanzibar .tz-steps--compact li { padding: 14px 0; }
+.demo-treasures-zanzibar .tz-book__form { background: #FBF8F2; padding: clamp(24px, 4vw, 44px) !important; border-top: 3px solid var(--brass); box-shadow: 0 30px 60px -40px rgba(22, 26, 51, .45); }
+.demo-treasures-zanzibar .tz-form__title { font: 600 32px/1.1 var(--font-display); margin: 0 0 22px; }
+.demo-treasures-zanzibar .tz-form__note { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+.demo-treasures-zanzibar .tz-radio { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; }
+.demo-treasures-zanzibar .tz-radio legend { font-weight: 600; font-size: 15px; margin-bottom: 8px; width: 100%; }
+.demo-treasures-zanzibar .tz-radio label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 500; cursor: pointer; }
+.demo-treasures-zanzibar .tz-radio input { width: 20px; height: 20px; min-height: 0; accent-color: var(--ink); }
+.demo-treasures-zanzibar .tz-map { padding-bottom: clamp(56px, 7vw, 96px) !important; }
+.demo-treasures-zanzibar .tz-map iframe { width: 100%; height: 380px; border: 0; filter: grayscale(.4) sepia(.15); }
+
+/* Responsive */
+@media (max-width: 1024px) {
+	.demo-treasures-zanzibar .tz-rooms__grid { grid-template-columns: 1fr 1fr; }
+	.demo-treasures-zanzibar .tz-quotes { grid-template-columns: 1fr; }
+	.demo-treasures-zanzibar .tz-policy__grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 900px) {
+	.demo-treasures-zanzibar .tz-hero__grid, .demo-treasures-zanzibar .tz-inside__grid, .demo-treasures-zanzibar .tz-town__grid,
+	.demo-treasures-zanzibar .tz-roomrow__grid, .demo-treasures-zanzibar .tz-book__grid { grid-template-columns: 1fr; }
+	.demo-treasures-zanzibar .tz-door { max-width: 420px; max-height: none; }
+	.demo-treasures-zanzibar .tz-roomrow.is-flip .tz-roomrow__frame { order: 0; }
+	.demo-treasures-zanzibar .tz-proof__list { grid-template-columns: 1fr 1fr; }
+	.demo-treasures-zanzibar .tz-proof__list li:nth-child(3) { border-left: 0; }
+	.demo-treasures-zanzibar .tz-proof__list li { border-top: 1px solid rgba(217, 190, 142, .2); }
+	.demo-treasures-zanzibar .tz-inside__media, .demo-treasures-zanzibar .tz-town__media { min-height: 0; padding-bottom: 32px; }
+	.demo-treasures-zanzibar .tz-book__info { position: static; }
+	.demo-treasures-zanzibar .site-foot__grid { grid-template-columns: 1fr; }
+	.demo-treasures-zanzibar .tz-rooftop__img img { aspect-ratio: 4 / 3; }
+	.demo-treasures-zanzibar .tz-rooftop__card { margin-top: -80px !important; padding: 32px 22px 28px !important; }
+}
+@media (max-width: 600px) {
+	.demo-treasures-zanzibar .tz-rooms__grid { grid-template-columns: 1fr; }
+	.demo-treasures-zanzibar .tz-feat { grid-template-columns: 1fr; }
+	.demo-treasures-zanzibar .tz-policy__grid { grid-template-columns: 1fr; }
+	.demo-treasures-zanzibar .tz-proof__list li { padding: 22px 16px; }
+	.demo-treasures-zanzibar .tz-proof__list strong { font-size: 30px; }
+	.demo-treasures-zanzibar .tz-rooftop__img img { aspect-ratio: 4 / 5; }
+}
+
+/* Book page polish */
+.demo-treasures-zanzibar .tz-book h1.elementor-heading-title { font-size: clamp(40px, 4.8vw, 66px); }
+.demo-treasures-zanzibar .tz-radio legend { padding: 0; }
+.demo-treasures-zanzibar .tz-map iframe { background: var(--bg-2); }

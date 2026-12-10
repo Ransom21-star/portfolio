@@ -1,0 +1,95 @@
+/* Shared base for concept demo sites. Each demo sets its own tokens in <slug>.css. */
+body.demo {
+	margin: 0;
+	background: var(--bg);
+	color: var(--ink);
+	font-family: var(--font-body);
+	font-size: 17px;
+	line-height: 1.65;
+	-webkit-font-smoothing: antialiased;
+	overflow-x: hidden;
+}
+body.demo *, body.demo *::before, body.demo *::after { box-sizing: border-box; }
+body.demo img { max-width: 100%; height: auto; display: block; }
+body.demo a { color: inherit; }
+body.demo :focus-visible { outline: 3px solid var(--focus, var(--accent)); outline-offset: 3px; border-radius: 4px; }
+body.demo .elementor-widget:not(:last-child) { margin-bottom: 0; }
+body.demo .elementor-widget-text-editor p:last-child { margin-bottom: 0; }
+body.demo .elementor-heading-title { font-family: var(--font-display); color: var(--ink); }
+/* Override leftover Elementor kit / Astra global colours for raw HTML content. */
+body.demo h1, body.demo h2, body.demo h3, body.demo h4, body.demo label, body.demo dt, body.demo legend { color: var(--ink); }
+body.demo input::placeholder, body.demo textarea::placeholder { color: var(--muted); opacity: .8; }
+
+.demo .skip-link { position: absolute; left: -9999px; top: 8px; z-index: 100; padding: 12px 18px; background: var(--ink); color: var(--bg); text-decoration: none; }
+.demo .skip-link:focus { left: 8px; }
+
+.demo .wrap { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: 24px; }
+@media (max-width: 767px) { .demo .wrap { padding-inline: 16px; } }
+
+/* Buttons */
+.demo .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 24px; border-radius: var(--radius-btn, 999px); font: 600 16px/1 var(--font-body); text-decoration: none; border: 1.5px solid transparent; cursor: pointer; transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease; }
+.demo .btn:hover { transform: translateY(-1px); }
+.demo .btn--solid { background: var(--accent); color: var(--on-accent, #fff); }
+.demo .btn--solid:hover { background: var(--accent-strong, var(--accent)); }
+.demo .btn--line { border-color: currentColor; color: inherit; background: transparent; }
+
+/* Elementor button widget → same look */
+.demo .elementor-button { min-height: 48px; padding: 0 24px; display: inline-flex; align-items: center; border-radius: var(--radius-btn, 999px); font: 600 16px/1 var(--font-body); background: var(--accent); color: var(--on-accent, #fff); transition: background-color .2s ease; }
+.demo .elementor-button:hover, .demo .elementor-button:focus { background: var(--accent-strong, var(--accent)); color: var(--on-accent, #fff); }
+.demo .is-line .elementor-button { background: transparent; color: inherit; border: 1.5px solid currentColor; }
+.demo .is-line .elementor-button:hover { background: transparent; color: inherit; }
+
+/* Header + mobile nav */
+.demo .site-head { position: relative; z-index: 50; }
+/* Make the Elementor widget that wraps the header sticky (the header alone is trapped by its wrapper's height). */
+body.demo .elementor-element:has(> .site-head),
+body.demo .elementor-element:has(> .elementor-widget-container > .site-head) { position: sticky; top: 0; z-index: 50; }
+.demo .site-head__bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 76px; }
+.demo .site-nav ul { display: flex; gap: 32px; list-style: none; margin: 0; padding: 0; align-items: center; }
+.demo .site-nav a { text-decoration: none; font-weight: 500; padding: 12px 0; display: inline-block; }
+.demo .site-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.demo .nav-toggle { display: none; min-width: 48px; min-height: 48px; border: 0 !important; background: transparent !important; box-shadow: none !important; color: inherit !important; cursor: pointer; padding: 0 !important; }
+.demo .nav-toggle svg { width: 26px; height: 26px; }
+@media (max-width: 900px) {
+	.demo .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+	.demo .site-nav { display: none; position: absolute; inset: 100% 0 auto 0; padding: 12px 16px 24px; background: var(--nav-bg, var(--bg)); border-bottom: 1px solid var(--line); }
+	.demo .site-nav.is-open { display: block; }
+	.demo .site-nav ul { flex-direction: column; align-items: stretch; gap: 0; }
+	.demo .site-nav li a { display: block; padding: 14px 0; border-bottom: 1px solid var(--line); }
+	.demo .site-nav .btn { margin-top: 16px; width: 100%; }
+	.demo .site-head__cta { display: none; }
+}
+
+/* Concept-project notice */
+.demo .concept-note { font-size: 14px; opacity: .85; }
+.demo .concept-note a { text-underline-offset: 3px; }
+
+/* Forms */
+.demo .form { display: grid; gap: 18px; }
+.demo .form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+@media (max-width: 600px) { .demo .form__row { grid-template-columns: 1fr; } }
+.demo .field { display: grid; gap: 8px; }
+.demo .field label { font-weight: 600; font-size: 15px; }
+.demo .field input, .demo .field select, .demo .field textarea { width: 100%; min-height: 50px; padding: 12px 14px; font: 400 16px/1.4 var(--font-body); color: var(--ink); background: var(--field-bg, #fff); border: 1.5px solid var(--line-strong, var(--line)); border-radius: var(--radius-field, 10px); }
+.demo .field textarea { min-height: 120px; resize: vertical; }
+.demo .was-validated .field :invalid { border-color: var(--error, #B3261E); }
+.demo .form__status { min-height: 1.5em; font-size: 15px; margin: 0; }
+
+/* Filters */
+.demo .filters { display: flex; flex-wrap: wrap; gap: 10px; }
+.demo .filter { min-height: 44px; padding: 0 18px; border-radius: var(--radius-btn, 999px); border: 1.5px solid var(--line-strong, var(--line)) !important; background: transparent !important; color: var(--ink) !important; font: 500 15px/1 var(--font-body); cursor: pointer; box-shadow: none !important; }
+.demo .filter[aria-pressed="true"] { background: var(--ink) !important; color: var(--bg) !important; border-color: var(--ink) !important; }
+.demo .filters__count { margin: 12px 0 0; font-size: 15px; color: var(--muted); }
+.demo [data-tags][hidden] { display: none !important; }
+.demo .only-mobile { display: none; }
+@media (max-width: 900px) { .demo .only-mobile { display: block; } }
+.demo .ast-scroll-top-icon { display: none !important; }
+.demo .e-con { --padding-top: 0; --padding-bottom: 0; --padding-left: 0; --padding-right: 0; }
+.demo .btn-row { flex-direction: row !important; flex-wrap: wrap; gap: 12px !important; }
+.demo .eyebrow p { margin: 0; }
+
+/* Reveal */
+.demo .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+.demo .reveal.is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .demo .reveal { opacity: 1; transform: none; transition: none; } }
+.elementor-editor-active .demo .reveal, body.elementor-editor-active .reveal { opacity: 1; transform: none; }
