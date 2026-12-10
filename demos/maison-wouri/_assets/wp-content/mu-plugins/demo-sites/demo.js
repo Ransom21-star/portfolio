@@ -89,3 +89,12 @@
 		});
 	});
 })();
+
+// Pre-select a room from ?room=... on booking forms (links from room cards).
+(function () {
+	var room = new URLSearchParams(location.search).get('room');
+	if (!room) return;
+	document.querySelectorAll('form[data-wa] select').forEach(function (sel) {
+		Array.prototype.forEach.call(sel.options, function (o) { if (o.text === room) sel.value = o.value || o.text; });
+	});
+})();
